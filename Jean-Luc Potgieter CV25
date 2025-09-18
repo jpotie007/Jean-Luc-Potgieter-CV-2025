@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jean-Luc Potgieter | Cybersecurity CV</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: #0f172a;
+      background-image: url('data:image/svg+xml;utf8,<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="40" height="40" fill="rgba(15,23,42,1)"/><path d="M10 0v5M10 15v10M10 25h10M30 25v10M30 0v5M30 15v10M30 25h-10" stroke="%2334d399" stroke-width="1.5"/><circle cx="10" cy="25" r="2" fill="%2334d399"/><circle cx="30" cy="25" r="2" fill="%2334d399"/><circle cx="10" cy="15" r="2" fill="%2334d399"/><circle cx="30" cy="15" r="2" fill="%2334d399"/></svg>');
+      background-repeat: repeat;
+    }
+  </style>
+</head>
+<body class="min-h-screen text-gray-100 font-sans">
+  <div class="max-w-3xl mx-auto p-6 my-12">
+    <div class="rounded-2xl shadow-2xl bg-white/80 backdrop-blur p-8 border border-blue-400">
+      <!-- Header -->
+      <header class="text-center mb-8">
+        <h1 class="text-4xl font-extrabold text-slate-900 tracking-tight">Jean-Luc Potgieter</h1>
+        <p class="text-lg text-emerald-700 font-medium">Cybersecurity Enthusiast | Future Ethical Hacker</p>
+        <p class="mt-2 text-gray-600">Pretoria, South Africa</p>
+        <p class="mt-1 text-gray-700">
+          📞 062 094 8218 |
+          📧 <a href="mailto:jpotie007@gmail.com" class="text-blue-600 underline">jpotie007@gmail.com</a>
+        </p>
+      </header>
+
+      <div class="border-b-2 border-emerald-300 mb-6"></div>
+
+      <!-- Summary -->
+      <section class="mb-8">
+        <h2 class="text-xl font-semibold text-emerald-900 mb-4">Professional Summary</h2>
+        <p>
+          Motivated and detail-oriented professional transitioning into the cybersecurity field with a strong foundation in compliance, SHEQ (Safety, Health, Environment & Quality), finance, and logistics. Hands-on experience with Microsoft Server environments, Linux distributions, and programming across multiple languages (Python, JavaScript, C#, SQL). Able to leverage AI-assisted coding tools (Lambda2.0 AI generator) to design and compile programs from scratch, while also scripting and debugging across different platforms.
+        </p>
+        <p class="mt-2">
+          Currently pursuing CompTIA certifications with long-term goals of specializing in penetration testing, ethical hacking, and cybersecurity defense.
+        </p>
+      </section>
+
+      <!-- Work Experience -->
+      <section class="mb-8">
+        <h2 class="text-xl font-semibold text-emerald-900 mb-4">Work Experience</h2>
+        <div>
+          <h3 class="font-bold text-gray-800">Financial Controller</h3>
+          <p class="italic text-gray-600">Isizwe Component – Electron Road (near OR Tambo International Airport)</p>
+          <p class="text-sm text-gray-500 mb-2">Sept 2022 – Oct 2023</p>
+          <ul class="list-disc ml-6 space-y-1">
+            <li>Acted as official SHE (Safety, Health & Environment) Representative</li>
+            <li>Led weekly inspections to eliminate hazards and ensure compliance</li>
+            <li>Maintained the SHE diary and participated in interdepartmental compliance meetings</li>
+            <li>Trained majority and new staff on the ERP system Accumatica</li>
+            <li>Co-launched the company’s logistics department (freight forwarding & customs)</li>
+            <li>Managed bank reconciliations and audit preparation</li>
+            <li>Developed strong cross-functional skills in compliance, logistics, and finance</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Education & Certifications -->
+      <section class="mb-8">
+        <h2 class="text-xl font-semibold text-emerald-900 mb-4">Education & Certifications</h2>
+        <ul class="list-disc ml-6 space-y-2">
+          <li><strong>GED Graduate</strong> – 2019 (Equivalent to South African Matric)</li>
+          <li><strong>Microsoft Certified: C# (Intermediate)</strong> – 12 Feb 2025</li>
+          <li>
+            <strong>CompTIA A+ Core 1 (220-1101) – Completed</strong> – 10 Nov 2024<br>
+            <span class="text-sm text-gray-600">Issued by: CompTIA | Credential ID: COMP001873562</span>
+          </li>
+          <li>
+            <strong>CompTIA A+ Core 2 (220-1102)</strong> – In Progress<br>
+            <span class="text-sm text-gray-600">Issued by: CompTIA</span>
+          </li>
+          <li>
+            <strong>CompTIA Network+</strong> – In Progress<br>
+            <span class="text-sm text-gray-600">Issued by: CompTIA</span>
+          </li>
+          <li>
+            <strong>CompTIA Security+</strong> – In Progress<br>
+            <span class="text-sm text-gray-600">Issued by: CompTIA</span>
+          </li>
+          <li>Future Goals: CompTIA Pentest+, CompTIA CySA+, Certified Ethical Hacker (CEH)</li>
+        </ul>
+      </section>
+
+      <!-- Skills -->
+      <section class="mb-8">
+        <h2 class="text-xl font-semibold text-emerald-900 mb-4">Skills</h2>
+        <h3 class="font-bold text-gray-800">Technical Skills</h3>
+        <ul class="list-disc ml-6 space-y-1 mb-4">
+          <li>Programming & Scripting: SQL (Beginner), Python 3.0 (Intermediate), JavaScript (Intermediate), C# (Intermediate)</li>
+          <li>AI-assisted programming with Lambda2.0 AI generator</li>
+          <li>Strong syntax knowledge across multiple languages</li>
+          <li>Microsoft Server administration (basic experience)</li>
+          <li>Linux OS (Ubuntu & Kali – beginner penetration testing)</li>
+          <li>Windows Server 2016/2019, Active Directory basics</li>
+          <li>Basic networking (TCP/IP fundamentals, subnetting, firewalls)</li>
+        </ul>
+        <h3 class="font-bold text-gray-800">Soft Skills</h3>
+        <ul class="list-disc ml-6 space-y-1">
+          <li>Analytical problem-solving</li>
+          <li>Team training and leadership</li>
+          <li>Strong communication skills</li>
+          <li>Adaptability and fast learning</li>
+        </ul>
+      </section>
+
+      <div class="border-t-2 border-emerald-300 mt-8 mb-4"></div>
+
+      <footer class="text-center text-gray-500 text-xs">
+        &copy; 2025 Jean-Luc Potgieter. All rights reserved.
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
